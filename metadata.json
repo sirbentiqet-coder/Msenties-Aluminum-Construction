@@ -1,0 +1,6 @@
+{
+  "name": "Msenties Aluminium and Construction",
+  "description": "Premium showcase and pricing simulator for bespoke high-grade aluminium installations and architectural structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
